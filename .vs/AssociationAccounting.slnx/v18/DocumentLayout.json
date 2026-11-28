@@ -1,0 +1,1345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\temp\\anok\\dump.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\accountingcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\accountingcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\categorizationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\categorizationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\importbatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\importbatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\accountingyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\accountingyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\accountingyearsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\accountingyearsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\banktransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\banktransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\textnormalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\textnormalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\reporting\\bankreconciliation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\reporting\\bankreconciliation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\reporting\\incomestatementcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\reporting\\incomestatementcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\membership\\membershipfeesplitter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\membership\\membershipfeesplitter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\reporting\\yearclosingvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\reporting\\yearclosingvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\categorybudget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\categorybudget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\categorization\\strategies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\categorization\\strategies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.domain\\categorization\\categorizationmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA98FD12-7D3C-D569-CA38-EF6ADA934964}|src\\AssociationAccounting.Domain\\AssociationAccounting.Domain.csproj|solutionrelative:src\\associationaccounting.domain\\categorization\\categorizationmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\import\\ibankfilereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\import\\ibankfilereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\import\\bankrowvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\import\\bankrowvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\abstractions\\iaccountingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\abstractions\\iaccountingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\import\\bankimportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\import\\bankimportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\reporting\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\reporting\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\categories\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\categories\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\years\\accountingyearservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\years\\accountingyearservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\export\\iannualreportexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\export\\iannualreportexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\transactions\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\transactions\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\categorization\\ruleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\categorization\\ruleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\export\\annualreportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\export\\annualreportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.application\\categorization\\categorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA8B7E5-9BD3-A0C2-1EAA-959484C736C9}|src\\AssociationAccounting.Application\\AssociationAccounting.Application.csproj|solutionrelative:src\\associationaccounting.application\\categorization\\categorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC47541-8894-38A9-F2E9-5337D69F357F}|src\\AssociationAccounting.Infrastructure\\AssociationAccounting.Infrastructure.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.infrastructure\\persistence\\categoryseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC47541-8894-38A9-F2E9-5337D69F357F}|src\\AssociationAccounting.Infrastructure\\AssociationAccounting.Infrastructure.csproj|solutionrelative:src\\associationaccounting.infrastructure\\persistence\\categoryseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC47541-8894-38A9-F2E9-5337D69F357F}|src\\AssociationAccounting.Infrastructure\\AssociationAccounting.Infrastructure.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.infrastructure\\persistence\\accountingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC47541-8894-38A9-F2E9-5337D69F357F}|src\\AssociationAccounting.Infrastructure\\AssociationAccounting.Infrastructure.csproj|solutionrelative:src\\associationaccounting.infrastructure\\persistence\\accountingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC47541-8894-38A9-F2E9-5337D69F357F}|src\\AssociationAccounting.Infrastructure\\AssociationAccounting.Infrastructure.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.infrastructure\\excel\\closedxmlbankfilereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC47541-8894-38A9-F2E9-5337D69F357F}|src\\AssociationAccounting.Infrastructure\\AssociationAccounting.Infrastructure.csproj|solutionrelative:src\\associationaccounting.infrastructure\\excel\\closedxmlbankfilereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC47541-8894-38A9-F2E9-5337D69F357F}|src\\AssociationAccounting.Infrastructure\\AssociationAccounting.Infrastructure.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC47541-8894-38A9-F2E9-5337D69F357F}|src\\AssociationAccounting.Infrastructure\\AssociationAccounting.Infrastructure.csproj|solutionrelative:src\\associationaccounting.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AC47541-8894-38A9-F2E9-5337D69F357F}|src\\AssociationAccounting.Infrastructure\\AssociationAccounting.Infrastructure.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.infrastructure\\excel\\closedxmlannualreportexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AC47541-8894-38A9-F2E9-5337D69F357F}|src\\AssociationAccounting.Infrastructure\\AssociationAccounting.Infrastructure.csproj|solutionrelative:src\\associationaccounting.infrastructure\\excel\\closedxmlannualreportexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\state\\selectedyearstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\state\\selectedyearstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\format.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\format.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\shared\\alerts.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\shared\\alerts.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\shared\\yearselector.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\shared\\yearselector.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\shared\\yearselector.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\shared\\yearselector.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\shared\\yearpagebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\shared\\yearpagebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\shared\\incomestatementview.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\shared\\incomestatementview.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\shared\\incomestatementview.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\shared\\incomestatementview.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\transactions.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\transactions.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\transactions.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\transactions.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\dashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\dashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\allocationeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\allocationeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\dashboard.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\dashboard.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\importexport.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\importexport.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\incomestatementpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\incomestatementpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\incomestatementpage.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\incomestatementpage.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\importexport.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\importexport.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\settings.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\settings.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\settings.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\settings.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F2AE8B-C59A-B8A8-3343-D19A00924D23}|tests\\AssociationAccounting.Tests\\AssociationAccounting.Tests.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\tests\\associationaccounting.tests\\domaintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F2AE8B-C59A-B8A8-3343-D19A00924D23}|tests\\AssociationAccounting.Tests\\AssociationAccounting.Tests.csproj|solutionrelative:tests\\associationaccounting.tests\\domaintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\global.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:global.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\program.cs.new||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\program.cs.new||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\layout\\mainlayout.razor.new||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\layout\\mainlayout.razor.new||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\balance.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\balance.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\components\\pages\\balance.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\components\\pages\\balance.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|c:\\users\\anok\\source\\repos\\anok\\handleminorbusiess\\src\\associationaccounting.web\\wwwroot\\app.css.new||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{59DD0FB5-3920-9872-6B16-4F48D99B22A1}|src\\AssociationAccounting.Web\\AssociationAccounting.Web.csproj|solutionrelative:src\\associationaccounting.web\\wwwroot\\app.css.new||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 302,
+          "SelectedChildIndex": 109,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:157:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:158:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:159:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:160:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:156:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:151:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:152:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:153:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:154:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:155:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:161:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "app.css.new",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\wwwroot\\app.css.new",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\wwwroot\\app.css.new",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\wwwroot\\app.css.new",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\wwwroot\\app.css.new",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-10-26T06:56:00.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Balance.razor.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Balance.razor.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\Balance.razor.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Balance.razor.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\Balance.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T06:55:59.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Balance.razor",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Balance.razor",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\Balance.razor",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Balance.razor",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\Balance.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-26T06:55:59.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "MainLayout.razor.new",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Layout\\MainLayout.razor.new",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Layout\\MainLayout.razor.new",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Layout\\MainLayout.razor.new",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Layout\\MainLayout.razor.new",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-10-26T06:55:59.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Program.cs.new",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Program.cs.new",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Program.cs.new",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Program.cs.new",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Program.cs.new",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-10-26T06:55:59.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-10-24T07:38:13.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "global.json",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\global.json",
+              "RelativeDocumentMoniker": "global.json",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\global.json",
+              "RelativeToolTip": "global.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-24T07:37:25.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "DomainTests.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\tests\\AssociationAccounting.Tests\\DomainTests.cs",
+              "RelativeDocumentMoniker": "tests\\AssociationAccounting.Tests\\DomainTests.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\tests\\AssociationAccounting.Tests\\DomainTests.cs",
+              "RelativeToolTip": "tests\\AssociationAccounting.Tests\\DomainTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:37:17.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": ".dockerignore",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\.dockerignore",
+              "RelativeDocumentMoniker": ".dockerignore",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\.dockerignore",
+              "RelativeToolTip": ".dockerignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-10-24T07:36:28.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-10-24T07:36:28.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-10-24T07:36:28.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Program.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Program.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:35:04.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Settings.razor",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Settings.razor",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\Settings.razor",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Settings.razor",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\Settings.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-24T07:34:25.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Settings.razor.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Settings.razor.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\Settings.razor.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Settings.razor.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\Settings.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:34:24.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ImportExport.razor",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\ImportExport.razor",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\ImportExport.razor",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\ImportExport.razor",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\ImportExport.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-24T07:33:24.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IncomeStatementPage.razor.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\IncomeStatementPage.razor.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\IncomeStatementPage.razor.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\IncomeStatementPage.razor.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\IncomeStatementPage.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:33:23.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IncomeStatementPage.razor",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\IncomeStatementPage.razor",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\IncomeStatementPage.razor",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\IncomeStatementPage.razor",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\IncomeStatementPage.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-24T07:33:23.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ImportExport.razor.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\ImportExport.razor.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\ImportExport.razor.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\ImportExport.razor.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\ImportExport.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:33:23.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Dashboard.razor.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Dashboard.razor.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\Dashboard.razor.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Dashboard.razor.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\Dashboard.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:32:23.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AllocationEditor.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\AllocationEditor.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\AllocationEditor.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\AllocationEditor.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\AllocationEditor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:32:23.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Dashboard.razor",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Dashboard.razor",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\Dashboard.razor",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Dashboard.razor",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\Dashboard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-24T07:32:23.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Transactions.razor",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Transactions.razor",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\Transactions.razor",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Transactions.razor",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\Transactions.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-24T07:32:23.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Transactions.razor.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Transactions.razor.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Pages\\Transactions.razor.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Pages\\Transactions.razor.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Pages\\Transactions.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:32:23.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IncomeStatementView.razor",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\IncomeStatementView.razor",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Shared\\IncomeStatementView.razor",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\IncomeStatementView.razor",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Shared\\IncomeStatementView.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-24T07:31:23.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IncomeStatementView.razor.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\IncomeStatementView.razor.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Shared\\IncomeStatementView.razor.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\IncomeStatementView.razor.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Shared\\IncomeStatementView.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:31:23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "YearPageBase.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\YearPageBase.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Shared\\YearPageBase.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\YearPageBase.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Shared\\YearPageBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:31:22.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "YearSelector.razor",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\YearSelector.razor",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Shared\\YearSelector.razor",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\YearSelector.razor",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Shared\\YearSelector.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-24T07:31:22.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "YearSelector.razor.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\YearSelector.razor.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Shared\\YearSelector.razor.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\YearSelector.razor.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Shared\\YearSelector.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:31:22.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Alerts.razor",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\Alerts.razor",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Components\\Shared\\Alerts.razor",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Components\\Shared\\Alerts.razor",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Components\\Shared\\Alerts.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-24T07:31:22.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Format.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Format.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\Format.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\Format.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\Format.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:30:51.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SelectedYearState.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\State\\SelectedYearState.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Web\\State\\SelectedYearState.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Web\\State\\SelectedYearState.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Web\\State\\SelectedYearState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:30:51.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ClosedXmlAnnualReportExporter.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Infrastructure\\Excel\\ClosedXmlAnnualReportExporter.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Infrastructure\\Excel\\ClosedXmlAnnualReportExporter.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Infrastructure\\Excel\\ClosedXmlAnnualReportExporter.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Infrastructure\\Excel\\ClosedXmlAnnualReportExporter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:29:56.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:29:56.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ClosedXmlBankFileReader.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Infrastructure\\Excel\\ClosedXmlBankFileReader.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Infrastructure\\Excel\\ClosedXmlBankFileReader.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Infrastructure\\Excel\\ClosedXmlBankFileReader.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Infrastructure\\Excel\\ClosedXmlBankFileReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:29:10.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AccountingDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Infrastructure\\Persistence\\AccountingDbContext.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Infrastructure\\Persistence\\AccountingDbContext.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Infrastructure\\Persistence\\AccountingDbContext.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Infrastructure\\Persistence\\AccountingDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:29:10.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CategorySeeder.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Infrastructure\\Persistence\\CategorySeeder.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Infrastructure\\Persistence\\CategorySeeder.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Infrastructure\\Persistence\\CategorySeeder.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Infrastructure\\Persistence\\CategorySeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:29:10.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CategorizationService.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Categorization\\CategorizationService.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Categorization\\CategorizationService.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Categorization\\CategorizationService.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Categorization\\CategorizationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:27:01.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AnnualReportService.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Export\\AnnualReportService.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Export\\AnnualReportService.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Export\\AnnualReportService.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Export\\AnnualReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:26:53.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:26:52.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RuleService.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Categorization\\RuleService.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Categorization\\RuleService.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Categorization\\RuleService.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Categorization\\RuleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:26:52.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Transactions\\TransactionService.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Transactions\\TransactionService.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Transactions\\TransactionService.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Transactions\\TransactionService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAIBJwJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:26:51.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IAnnualReportExporter.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Export\\IAnnualReportExporter.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Export\\IAnnualReportExporter.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Export\\IAnnualReportExporter.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Export\\IAnnualReportExporter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:26:50.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AccountingYearService.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Years\\AccountingYearService.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Years\\AccountingYearService.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Years\\AccountingYearService.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Years\\AccountingYearService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:24:36.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Categories\\CategoryService.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Categories\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Categories\\CategoryService.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Categories\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:24:33.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Reporting\\ReportService.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Reporting\\ReportService.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Reporting\\ReportService.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Reporting\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:24:27.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BankImportService.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Import\\BankImportService.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Import\\BankImportService.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Import\\BankImportService.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Import\\BankImportService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAIBJwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:22:37.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IAccountingDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Abstractions\\IAccountingDbContext.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Abstractions\\IAccountingDbContext.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Abstractions\\IAccountingDbContext.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Abstractions\\IAccountingDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:21:21.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BankRowValidator.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Import\\BankRowValidator.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Import\\BankRowValidator.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Import\\BankRowValidator.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Import\\BankRowValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:21:21.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IBankFileReader.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Import\\IBankFileReader.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Application\\Import\\IBankFileReader.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Application\\Import\\IBankFileReader.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Application\\Import\\IBankFileReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:21:13.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategorizationModels.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Categorization\\CategorizationModels.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\Categorization\\CategorizationModels.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Categorization\\CategorizationModels.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\Categorization\\CategorizationModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:19:36.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Strategies.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Categorization\\Strategies.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\Categorization\\Strategies.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Categorization\\Strategies.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\Categorization\\Strategies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:19:36.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryBudget.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\CategoryBudget.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\CategoryBudget.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\CategoryBudget.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\CategoryBudget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:19:31.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "YearClosingValidator.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Reporting\\YearClosingValidator.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\Reporting\\YearClosingValidator.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Reporting\\YearClosingValidator.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\Reporting\\YearClosingValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:17:56.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MembershipFeeSplitter.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Membership\\MembershipFeeSplitter.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\Membership\\MembershipFeeSplitter.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Membership\\MembershipFeeSplitter.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\Membership\\MembershipFeeSplitter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:17:52.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IncomeStatementCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Reporting\\IncomeStatementCalculator.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\Reporting\\IncomeStatementCalculator.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Reporting\\IncomeStatementCalculator.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\Reporting\\IncomeStatementCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:17:52.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BankReconciliation.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Reporting\\BankReconciliation.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\Reporting\\BankReconciliation.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Reporting\\BankReconciliation.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\Reporting\\BankReconciliation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:17:51.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TextNormalizer.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\TextNormalizer.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\TextNormalizer.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\TextNormalizer.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\TextNormalizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:15:33.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BankTransaction.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\BankTransaction.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\BankTransaction.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\BankTransaction.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\BankTransaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:15:32.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\DomainException.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\DomainException.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\DomainException.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:15:32.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountingYearSettings.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\AccountingYearSettings.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\AccountingYearSettings.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\AccountingYearSettings.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\AccountingYearSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:15:30.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountingYear.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\AccountingYear.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\AccountingYear.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\AccountingYear.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\AccountingYear.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:15:29.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ImportBatch.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\ImportBatch.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\ImportBatch.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\ImportBatch.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\ImportBatch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:15:29.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategorizationRule.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\CategorizationRule.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\CategorizationRule.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\CategorizationRule.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\CategorizationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:15:28.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountingCategory.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\AccountingCategory.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\AccountingCategory.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\AccountingCategory.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\AccountingCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:15:27.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Enums.cs",
+              "RelativeDocumentMoniker": "src\\AssociationAccounting.Domain\\Enums.cs",
+              "ToolTip": "C:\\Users\\anok\\source\\repos\\ANOK\\HandleMinorBusiess\\src\\AssociationAccounting.Domain\\Enums.cs",
+              "RelativeToolTip": "src\\AssociationAccounting.Domain\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T07:15:27.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dump.ps1",
+              "DocumentMoniker": "C:\\temp\\anok\\dump.ps1",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\temp\\anok\\dump.ps1",
+              "ToolTip": "C:\\temp\\anok\\dump.ps1",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\temp\\anok\\dump.ps1",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-10-24T07:04:52.25Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 302,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 400,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

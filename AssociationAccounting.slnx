@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AssociationAccounting.Application/AssociationAccounting.Application.csproj" />
+    <Project Path="src/AssociationAccounting.Domain/AssociationAccounting.Domain.csproj" />
+    <Project Path="src/AssociationAccounting.Infrastructure/AssociationAccounting.Infrastructure.csproj" />
+    <Project Path="src/AssociationAccounting.Web/AssociationAccounting.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AssociationAccounting.Tests/AssociationAccounting.Tests.csproj" />
+  </Folder>
+</Solution>

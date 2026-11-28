@@ -1,0 +1,40 @@
+@page "/"
+@inherits YearPageBase
+
+<PageTitle>Overblik</PageTitle>
+<h1>Overblik @YearState.Current?.Year</h1>
+<Alerts Error="@Error" />
+
+@if (YearState.Current is null)
+{
+    <p>Der er endnu ikke oprettet et regnskabsår. <a href="indstillinger">Opret et regnskabsår</a>.</p>
+}
+else if (Data is not null)
+{
+    <div class="cards">
+        <div class="card"><div class="label">Status</div><div class="value">@(YearState.Current.Status == YearStatus.Open ? "Åbent" : "Afsluttet")</div></div>
+        <div class="card"><div class="label">Bankposteringer</div><div class="value">@Data.TransactionCount</div></div>
+        <div class="card"><div class="label">Godkendte</div><div class="value">@Data.ApprovedCount</div></div>
+        <div class="card @(Data.NeedsActionCount > 0 ? "warn" : "")"><div class="label">Kræver gennemgang</div><div class="value"><a href="posteringer?handling=1">@Data.NeedsActionCount</a></div></div>
+        <div class="card"><div class="label">Indtægter</div><div class="value">@Format.Amount(Data.Statement.TotalIncome)</div></div>
+        <div class="card"><div class="label">Udgifter</div><div class="value">@Format.Amount(Data.Statement.TotalExpenses)</div></div>
+        <div class="card"><div class="label">Årets resultat</div><div class="value @(Data.Statement.Result < 0 ? "neg" : "")">@Format.Amount(Data.Statement.Result)</div></div>
+        <div class="card @(Data.Reconciliation.IsReconciled ? "ok" : "warn")">
+            <div class="label">Bankafstemning</div>
+            <div class="value">
+                @if (Data.Reconciliation.RegisteredClosingBalance is null)
+                {
+                    <span>Ultimo mangler</span>
+                }
+                else if (Data.Reconciliation.IsReconciled)
+                {
+                    <span>Stemmer</span>
+                }
+                else
+                {
+                    <span>Difference @Format.Amount(Data.Reconciliation.Difference)</span>
+                }
+            </div>
+        </div>
+    </div>
+}

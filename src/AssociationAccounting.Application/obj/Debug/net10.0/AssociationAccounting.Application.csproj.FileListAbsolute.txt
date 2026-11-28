@@ -1,0 +1,15 @@
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\obj\Debug\net10.0\AssociationAccounting.Application.csproj.AssemblyReference.cache
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\obj\Debug\net10.0\AssociationAccounting.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\obj\Debug\net10.0\AssociationAccounting.Application.AssemblyInfoInputs.cache
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\obj\Debug\net10.0\AssociationAccounting.Application.AssemblyInfo.cs
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\obj\Debug\net10.0\AssociationAccounting.Application.csproj.CoreCompileInputs.cache
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\bin\Debug\net10.0\AssociationAccounting.Application.deps.json
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\bin\Debug\net10.0\AssociationAccounting.Application.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\bin\Debug\net10.0\AssociationAccounting.Application.pdb
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\bin\Debug\net10.0\AssociationAccounting.Domain.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\bin\Debug\net10.0\AssociationAccounting.Domain.pdb
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\obj\Debug\net10.0\Associat.3AC9D62F.Up2Date
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\obj\Debug\net10.0\AssociationAccounting.Application.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\obj\Debug\net10.0\refint\AssociationAccounting.Application.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\obj\Debug\net10.0\AssociationAccounting.Application.pdb
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Application\obj\Debug\net10.0\ref\AssociationAccounting.Application.dll

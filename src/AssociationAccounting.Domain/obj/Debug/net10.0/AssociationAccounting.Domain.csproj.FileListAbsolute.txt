@@ -1,0 +1,11 @@
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Domain\bin\Debug\net10.0\AssociationAccounting.Domain.deps.json
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Domain\bin\Debug\net10.0\AssociationAccounting.Domain.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Domain\bin\Debug\net10.0\AssociationAccounting.Domain.pdb
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Domain\obj\Debug\net10.0\AssociationAccounting.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Domain\obj\Debug\net10.0\AssociationAccounting.Domain.AssemblyInfoInputs.cache
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Domain\obj\Debug\net10.0\AssociationAccounting.Domain.AssemblyInfo.cs
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Domain\obj\Debug\net10.0\AssociationAccounting.Domain.csproj.CoreCompileInputs.cache
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Domain\obj\Debug\net10.0\AssociationAccounting.Domain.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Domain\obj\Debug\net10.0\refint\AssociationAccounting.Domain.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Domain\obj\Debug\net10.0\AssociationAccounting.Domain.pdb
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Domain\obj\Debug\net10.0\ref\AssociationAccounting.Domain.dll

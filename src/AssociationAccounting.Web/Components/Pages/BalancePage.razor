@@ -1,0 +1,83 @@
+@page "/beholdning"
+@inherits YearPageBase
+
+<PageTitle>Beholdning</PageTitle>
+<h1>Beholdning og afstemning @YearState.Current?.Year</h1>
+<Alerts Error="@Error" Message="@Message" />
+
+@if (Reconciliation is not null && Balance is not null)
+{
+    <div class="split">
+        <section class="left">
+            <h2>Bankafstemning</h2>
+            <table class="statement">
+                <tr><td>Primobeholdning</td><td class="num">@Format.Amount(Reconciliation.OpeningBalance)</td></tr>
+                <tr><td>Årets indbetalinger</td><td class="num">@Format.Amount(Reconciliation.TotalIncoming)</td></tr>
+                <tr><td>Årets udbetalinger</td><td class="num">-@Format.Amount(Reconciliation.TotalOutgoing)</td></tr>
+                <tr class="total"><td>Beregnet ultimobeholdning</td><td class="num">@Format.Amount(Reconciliation.CalculatedClosingBalance)</td></tr>
+                <tr><td>Ultimobeholdning ifølge banken</td><td class="num">@Format.Amount(Reconciliation.RegisteredClosingBalance)</td></tr>
+                <tr class="grand @(Reconciliation.IsReconciled ? "" : "neg")"><td>Difference</td><td class="num">@Format.Amount(Reconciliation.Difference)</td></tr>
+            </table>
+            @if (Reconciliation.RegisteredClosingBalance is not null && !Reconciliation.IsReconciled)
+            {
+                <div class="alert err">Bankafstemningen stemmer ikke. Kontrollér primobeholdning, manglende importer (fx ved bankskifte) og ultimobeholdning.</div>
+            }
+
+            @if (IsOpen)
+            {
+                <h3>Rediger beholdninger</h3>
+                <div class="form-row">
+                    <label>Primobeholdning <input @bind="OpeningText" /></label>
+                    <label>Ultimo ifølge banken <input @bind="ClosingText" placeholder="ikke indtastet" /></label>
+                    <button class="btn" @onclick="SaveBalancesAsync">Gem</button>
+                </div>
+                @if (SuggestedOpening is not null && SuggestedOpening != Reconciliation.OpeningBalance)
+                {
+                    <p class="muted">Forslag fra forrige års ultimo: @Format.Amount(SuggestedOpening) <button class="btn-link" @onclick="UseSuggestion">Brug forslag</button></p>
+                }
+            }
+        </section>
+        <aside class="right">
+            <h2>Balance pr. 31. december</h2>
+            <table class="statement">
+                <tr class="section"><td colspan="2">Aktiver</td></tr>
+                <tr><td>Bankindestående</td><td class="num">@Format.Amount(Balance.BankBalance)</td></tr>
+                <tr class="total"><td>Aktiver i alt</td><td class="num">@Format.Amount(Balance.TotalAssets)</td></tr>
+                <tr class="section"><td colspan="2">Passiver</td></tr>
+                <tr><td>Balanceposter (fx forudbetalt kontingent)</td><td class="num">@Format.Amount(Balance.Liabilities)</td></tr>
+                <tr><td>Egenkapital primo</td><td class="num">@Format.Amount(Balance.OpeningEquity)</td></tr>
+                <tr><td>Årets resultat</td><td class="num">@Format.Amount(Balance.Result)</td></tr>
+                <tr><td>Egenkapital ultimo</td><td class="num">@Format.Amount(Balance.ClosingEquity)</td></tr>
+                <tr class="total"><td>Passiver i alt</td><td class="num">@Format.Amount(Balance.TotalLiabilitiesAndEquity)</td></tr>
+                <tr class="grand @(Balance.Check == 0 ? "" : "neg")"><td>Afstemning</td><td class="num">@Format.Amount(Balance.Check)</td></tr>
+            </table>
+        </aside>
+    </div>
+
+    <h2>Årsafslutning</h2>
+    @if (IsOpen)
+    {
+        <button class="btn" @onclick="CheckClosingAsync">Kontrollér året</button>
+        @if (Issues is not null)
+        {
+            @if (Issues.Count == 0)
+            {
+                <div class="alert ok">Alle kontroller er opfyldt.</div>
+                <button class="btn primary" @onclick="CloseYearAsync">Afslut regnskabsåret</button>
+            }
+            else
+            {
+                <div class="alert err">Året kan ikke afsluttes. @Issues.Count problem(er):</div>
+                <ul class="issues">
+                    @foreach (var i in Issues.Take(100)) { <li>@i.Message</li> }
+                </ul>
+            }
+        }
+    }
+    else
+    {
+        <p>Året er afsluttet og låst. Kategorinavne og beløb er fastfrosset.</p>
+        <label><input type="checkbox" @bind="ConfirmReopen" /> Jeg forstår, at genåbning gør det muligt at ændre et afsluttet regnskab.</label>
+        <button class="btn danger" disabled="@(!ConfirmReopen)" @onclick="ReopenAsync">Genåbn året</button>
+    }
+}

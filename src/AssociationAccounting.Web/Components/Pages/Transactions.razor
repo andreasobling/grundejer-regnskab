@@ -1,0 +1,157 @@
+@page "/posteringer"
+@inherits YearPageBase
+
+<PageTitle>Bankposteringer</PageTitle>
+
+<div class="split">
+    <section class="left">
+        <h1>Bankposteringer @YearState.Current?.Year</h1>
+        <Alerts Error="@Error" Message="@Message" />
+
+        <div class="filters">
+            <input type="date" @bind="FilterFrom" @bind:after="ReloadAsync" title="Fra dato" />
+            <input type="date" @bind="FilterTo" @bind:after="ReloadAsync" title="Til dato" />
+            <select @bind="FilterCategoryId" @bind:after="ReloadAsync">
+                <option value="0">Alle kategorier</option>
+                @foreach (var c in Categories) { <option value="@c.Id">@c.AccountNumber @c.Name</option> }
+            </select>
+            <select @bind="FilterStatus" @bind:after="ReloadAsync">
+                <option value="">Alle statusser</option>
+                @foreach (var s in Enum.GetValues<CategorizationStatus>()) { <option value="@s">@Format.Status(s)</option> }
+            </select>
+            <input type="search" placeholder="Søg i tekst…" @bind="FilterSearch" @bind:event="oninput" @bind:after="ReloadAsync" />
+            <label><input type="checkbox" @bind="FilterNeedsAction" @bind:after="ReloadAsync" /> Kræver handling</label>
+            <label><input type="checkbox" @bind="FilterMissingVoucher" @bind:after="ReloadAsync" /> Uden bilag</label>
+            @if (IsOpen)
+            {
+                <button class="btn" @onclick="AutoCategorizeAsync">Foreslå kategorier</button>
+            }
+        </div>
+
+        <table class="grid">
+            <thead>
+                <tr>
+                    <th @onclick='() => SortBy("date")'>Dato @SortMark("date")</th>
+                    <th @onclick='() => SortBy("text")'>Beskrivelse @SortMark("text")</th>
+                    <th class="num" @onclick='() => SortBy("amount")'>Beløb @SortMark("amount")</th>
+                    <th @onclick='() => SortBy("cat")'>Kategori @SortMark("cat")</th>
+                    <th @onclick='() => SortBy("status")'>Status @SortMark("status")</th>
+                    <th @onclick='() => SortBy("conf")'>Sikkerhed @SortMark("conf")</th>
+                    <th @onclick='() => SortBy("voucher")'>Bilag @SortMark("voucher")</th>
+                    <th class="num" @onclick='() => SortBy("diff")'>Difference @SortMark("diff")</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var t in Sorted)
+                {
+                    <tr class="@(t.Id == Editor?.Id ? "selected" : "")" @onclick="() => SelectAsync(t.Id)">
+                        <td>@Format.Date(t.Date)</td>
+                        <td>@t.Description @if (t.HasOpenReviews) { <span class="flag" title="Har kontrolbemærkning">⚑</span> }</td>
+                        <td class="num @(t.Amount < 0 ? "neg" : "")">@Format.Amount(t.Amount)</td>
+                        <td>@t.Categories</td>
+                        <td><span class="@Format.StatusCss(t.Status)">@Format.Status(t.Status)</span></td>
+                        <td>@Format.Confidence(t.Confidence)</td>
+                        <td>@t.VoucherNumber</td>
+                        <td class="num @(t.Difference != 0 ? "neg" : "")">@(t.Difference != 0 ? Format.Amount(t.Difference) : "")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        <p class="muted">@Items.Count posteringer · sum @Format.Amount(Items.Sum(i => i.Amount))</p>
+    </section>
+
+    <aside class="right">
+        @if (Editor is not null)
+        {
+            <div class="editor">
+                <h2>@Format.Date(Editor.Transaction.TransactionDate) · @Format.Amount(Editor.Transaction.Amount) kr.</h2>
+                <p class="bank-text">@Editor.Transaction.Description @if (Editor.Transaction.AdditionalText is not null) { <br /><small>@Editor.Transaction.AdditionalText</small> }</p>
+                @if (Editor.Transaction.SuggestionReason is not null)
+                {
+                    <p class="muted">Forslag (@Format.Confidence(Editor.Transaction.Confidence)): @Editor.Transaction.SuggestionReason</p>
+                }
+                @foreach (var r in Editor.Transaction.Reviews.Where(r => !r.IsResolved))
+                {
+                    <div class="alert info"><strong>@Format.Review(r.ReviewType):</strong> @r.Note</div>
+                }
+
+                <table class="alloc">
+                    <thead><tr><th>Kategori</th><th class="num">Beløb</th><th></th></tr></thead>
+                    <tbody>
+                        @foreach (var line in Editor.Lines)
+                        {
+                            <tr>
+                                <td>
+                                    <select @bind="line.CategoryId" disabled="@(!IsOpen)">
+                                        <option value="0">– vælg –</option>
+                                        @foreach (var c in Categories.Where(c => c.IsActive || c.Id == line.CategoryId)) { <option value="@c.Id">@c.AccountNumber @c.Name</option> }
+                                    </select>
+                                </td>
+                                <td><input class="num" @bind="line.AmountText" @bind:event="oninput" disabled="@(!IsOpen)" /></td>
+                                <td>@if (IsOpen) { <button class="btn-link" title="Fjern linje" @onclick="() => Editor.Lines.Remove(line)">✕</button> }</td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td>@if (IsOpen) { <button class="btn-link" @onclick="Editor.AddLine">+ Tilføj kategori</button> }</td>
+                            <td class="num">@Format.Amount(Editor.AllocatedTotal)</td>
+                            <td></td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                @if (Editor.Difference != 0)
+                {
+                    <div class="alert err">Uforklaret difference: @Format.Amount(Editor.Difference) kr.
+                        @if (IsOpen && Editor.Lines.Count > 0) { <button class="btn-link" @onclick="Editor.PutDifferenceOnLastLine">Læg på sidste linje</button> }
+                    </div>
+                }
+
+                <label>Bilagsnummer<input @bind="Editor.VoucherNumber" disabled="@(!IsOpen)" /></label>
+                <label>Intern kommentar<textarea rows="2" @bind="Editor.Comment" disabled="@(!IsOpen)"></textarea></label>
+
+                @if (IsOpen)
+                {
+                    <div class="actions">
+                        <button class="btn" @onclick="() => SaveAsync(false)">Gem</button>
+                        <button class="btn primary" disabled="@(!Editor.CanApprove)" @onclick="() => SaveAsync(true)">Gem og godkend</button>
+                        @if (Editor.Transaction.CategorizationStatus == CategorizationStatus.ManuallyApproved)
+                        {
+                            <button class="btn" @onclick="UnapproveAsync">Fjern godkendelse</button>
+                        }
+                        <button class="btn" @onclick="() => ShowRuleForm = !ShowRuleForm">Gem som regel…</button>
+                    </div>
+                    @if (ShowRuleForm)
+                    {
+                        <div class="rule-form">
+                            <p class="muted">Opret en generel regel ud fra denne fordeling. Fremtidige posteringer, hvis tekst indeholder søgeteksten, får samme fordeling.</p>
+                            <label>Søgetekst<input @bind="RuleText" /></label>
+                            <label><input type="checkbox" @bind="RuleIsMembership" /> Kontingentbetaling (fordel efter årets satser)</label>
+                            <button class="btn" @onclick="SaveRuleAsync">Opret regel</button>
+                        </div>
+                    }
+                }
+
+                @if (Editor.Transaction.AuditEntries.Count > 0)
+                {
+                    <details>
+                        <summary>Ændringshistorik (@Editor.Transaction.AuditEntries.Count)</summary>
+                        <ul class="audit">
+                            @foreach (var a in Editor.Transaction.AuditEntries.OrderByDescending(a => a.Timestamp))
+                            {
+                                <li>@a.Timestamp.ToLocalTime().ToString("dd-MM-yyyy HH:mm"): @a.Change</li>
+                            }
+                        </ul>
+                    </details>
+                }
+                <p class="muted">Importeret fra @Editor.Transaction.ImportBatch?.FileName (række @Editor.Transaction.SourceRowNumber). Bankens beløb ændres aldrig.</p>
+            </div>
+        }
+
+        <details class="live" open>
+            <summary>Resultatopgørelse (live)</summary>
+            <IncomeStatementView Statement="Statement" OnCategoryClick="FilterOnCategoryAsync" SelectedCategoryId="@(FilterCategoryId == 0 ? null : FilterCategoryId)" />
+        </details>
+    </aside>
+</div>

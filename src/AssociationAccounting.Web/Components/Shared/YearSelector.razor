@@ -1,0 +1,13 @@
+@if (State.Years.Count == 0)
+{
+    <a class="year-selector" href="indstillinger">Opret regnskabsår</a>
+}
+else
+{
+    <select class="year-selector" value="@State.Current?.Id" @onchange="OnChange" aria-label="Regnskabsår">
+        @foreach (var y in State.Years)
+        {
+            <option value="@y.Id">@y.Year @(y.Status == YearStatus.Closed ? "(afsluttet)" : "")</option>
+        }
+    </select>
+}

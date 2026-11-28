@@ -1,0 +1,35 @@
+@page "/resultat"
+@inherits YearPageBase
+
+<PageTitle>Resultatopgørelse</PageTitle>
+<h1>Resultatopgørelse @YearState.Current?.Year</h1>
+<Alerts Error="@Error" />
+<p class="muted">Klik på en kategori for at se de bankposteringer og fordelingslinjer, der indgår i beløbet.</p>
+
+<div class="split">
+    <section class="left">
+        <IncomeStatementView Statement="Statement" ShowBudget="true" OnCategoryClick="ShowCategoryAsync" SelectedCategoryId="SelectedCategoryId" />
+    </section>
+    <aside class="right">
+        @if (Lines is not null)
+        {
+            <h2>@SelectedCategoryName</h2>
+            <table class="grid">
+                <thead><tr><th>Dato</th><th>Tekst</th><th class="num">Bankbeløb</th><th class="num">Fordelt</th><th>Bilag</th></tr></thead>
+                <tbody>
+                    @foreach (var l in Lines)
+                    {
+                        <tr>
+                            <td>@Format.Date(l.Date)</td>
+                            <td><a href="posteringer?kategori=@SelectedCategoryId">@l.Description</a></td>
+                            <td class="num">@Format.Amount(l.BankAmount)</td>
+                            <td class="num">@Format.Amount(l.AllocatedAmount)</td>
+                            <td>@l.VoucherNumber</td>
+                        </tr>
+                    }
+                </tbody>
+                <tfoot><tr class="total"><td colspan="3">I alt (med bankens fortegn)</td><td class="num">@Format.Amount(Lines.Sum(l => l.AllocatedAmount))</td><td></td></tr></tfoot>
+            </table>
+        }
+    </aside>
+</div>

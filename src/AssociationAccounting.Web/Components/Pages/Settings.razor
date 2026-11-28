@@ -1,0 +1,118 @@
+@page "/indstillinger"
+@inherits YearPageBase
+
+<PageTitle>Indstillinger</PageTitle>
+<h1>Indstillinger</h1>
+<Alerts Error="@Error" Message="@Message" />
+
+<div class="tabs">
+    <button class="@(Tab == "years" ? "active" : "")" @onclick='() => Tab = "years"'>Regnskabsår og satser</button>
+    <button class="@(Tab == "cats" ? "active" : "")" @onclick='() => Tab = "cats"'>Kategorier og budget</button>
+    <button class="@(Tab == "rules" ? "active" : "")" @onclick='() => Tab = "rules"'>Kategoriseringsregler</button>
+</div>
+
+@if (Tab == "years")
+{
+    <h2>Opret regnskabsår</h2>
+    <div class="form-row">
+        <label>Årstal <input type="number" @bind="NewYear" @bind:after="SuggestOpeningAsync" /></label>
+        <label>Primobeholdning <input @bind="NewOpeningText" placeholder="forslag fra forrige år" /></label>
+        <button class="btn primary" @onclick="CreateYearAsync">Opret</button>
+    </div>
+
+    <h2>Regnskabsår</h2>
+    <table class="grid">
+        <thead><tr><th>År</th><th>Status</th><th class="num">Primo</th><th class="num">Ultimo (bank)</th></tr></thead>
+        <tbody>
+            @foreach (var y in YearState.Years)
+            {
+                <tr class="@(y.Id == YearId ? "selected" : "")" @onclick="() => YearState.Select(y.Id)">
+                    <td>@y.Year</td><td>@(y.Status == YearStatus.Open ? "Åbent" : "Afsluttet")</td>
+                    <td class="num">@Format.Amount(y.OpeningBalance)</td><td class="num">@Format.Amount(y.ClosingBalance)</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    @if (YearState.Current is not null)
+    {
+        <h2>Kontingentsatser @YearState.Current.Year</h2>
+        <p class="muted">Bruges kun til at genkende og foreslå fordeling af kontingentbetalinger. Der bogføres aldrig manglende beløb.</p>
+        <div class="form-row">
+            <label>Kontingent <input @bind="FeeText" /></label>
+            <label>Porto <input @bind="PostageText" /></label>
+            <label>Rykkergebyr <input @bind="ReminderText" /></label>
+            <button class="btn" disabled="@(!IsOpen)" @onclick="SaveRatesAsync">Gem satser</button>
+        </div>
+    }
+}
+else if (Tab == "cats")
+{
+    <p class="muted">Kategorier deles af alle år. Afsluttede år bruger en fastfrosset kopi, så ændringer påvirker ikke afsluttede regnskaber. Budget gælder for det valgte år (@YearState.Current?.Year).</p>
+    <table class="grid">
+        <thead><tr><th>Konto</th><th>Navn</th><th>Type</th><th>Rolle</th><th>Sortering</th><th>Aktiv</th><th>Budget @YearState.Current?.Year</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var c in CategoryRows)
+            {
+                <tr>
+                    <td><input type="number" class="short" @bind="c.Category.AccountNumber" /></td>
+                    <td><input @bind="c.Category.Name" /><br /><input class="desc" placeholder="Beskrivelse" @bind="c.Category.Description" /></td>
+                    <td>
+                        <select @bind="c.Category.CategoryType">
+                            @foreach (var t in Enum.GetValues<CategoryType>()) { <option value="@t">@Format.CategoryType(t)</option> }
+                        </select>
+                    </td>
+                    <td>
+                        <select @bind="c.Category.Role">
+                            @foreach (var r in Enum.GetValues<CategoryRole>()) { <option value="@r">@RoleName(r)</option> }
+                        </select>
+                    </td>
+                    <td><input type="number" class="short" @bind="c.Category.DisplayOrder" /></td>
+                    <td><input type="checkbox" @bind="c.Category.IsActive" /></td>
+                    <td><input class="short" @bind="c.BudgetText" disabled="@(!IsOpen || c.Category.Id == 0)" /></td>
+                    <td><button class="btn" @onclick="() => SaveCategoryAsync(c)">Gem</button></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <button class="btn" @onclick="AddCategory">+ Ny kategori</button>
+}
+else
+{
+    <p class="muted">Regler er niveau 1 i den automatiske kategorisering. Søgeteksten matches uden hensyn til store/små bogstaver og danske tegn. Højeste prioritet vinder.</p>
+    <table class="grid">
+        <thead><tr><th>Navn</th><th>Søgetekst</th><th>Retning</th><th>Fordeling</th><th>Prioritet</th><th>Aktiv</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var r in Rules)
+            {
+                <tr>
+                    <td>@r.Name</td>
+                    <td>@r.MatchText @(r.MatchAmount is null ? "" : $"(beløb {Format.Amount(r.MatchAmount)})")</td>
+                    <td>@(r.IncomingOnly switch { true => "Indbetaling", false => "Udbetaling", _ => "Begge" })</td>
+                    <td>@(r.IsMembershipPayment ? "Kontingent efter årets satser" : string.Join(" + ", r.Lines.Select(l => CategoryName(l.AccountingCategoryId) + (l.FixedAmount is null ? " (rest)" : $" {Format.Amount(l.FixedAmount)}"))))</td>
+                    <td>@r.Priority</td>
+                    <td>@(r.IsActive ? "Ja" : "Nej")</td>
+                    <td><button class="btn-link" @onclick="() => DeleteRuleAsync(r.Id)">Slet</button></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <h3>Ny regel</h3>
+    <div class="form-row">
+        <label>Søgetekst <input @bind="NewRuleText" /></label>
+        <label>Retning
+            <select @bind="NewRuleDirection">
+                <option value="">Begge</option><option value="in">Indbetaling</option><option value="out">Udbetaling</option>
+            </select>
+        </label>
+        <label>Kategori
+            <select @bind="NewRuleCategoryId">
+                <option value="0">Kontingent efter årets satser</option>
+                @foreach (var c in CategoryRows.Where(c => c.Category.IsActive && c.Category.Id != 0)) { <option value="@c.Category.Id">@c.Category.AccountNumber @c.Category.Name</option> }
+            </select>
+        </label>
+        <label>Prioritet <input type="number" class="short" @bind="NewRulePriority" /></label>
+        <button class="btn" @onclick="CreateRuleAsync">Opret regel</button>
+    </div>
+}

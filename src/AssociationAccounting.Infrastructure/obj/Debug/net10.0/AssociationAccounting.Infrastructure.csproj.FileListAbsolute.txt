@@ -1,0 +1,17 @@
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\obj\Debug\net10.0\AssociationAccounting.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\obj\Debug\net10.0\AssociationAccounting.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\obj\Debug\net10.0\AssociationAccounting.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\obj\Debug\net10.0\AssociationAccounting.Infrastructure.AssemblyInfo.cs
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\obj\Debug\net10.0\AssociationAccounting.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\bin\Debug\net10.0\AssociationAccounting.Infrastructure.deps.json
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\bin\Debug\net10.0\AssociationAccounting.Infrastructure.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\bin\Debug\net10.0\AssociationAccounting.Infrastructure.pdb
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\bin\Debug\net10.0\AssociationAccounting.Application.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\bin\Debug\net10.0\AssociationAccounting.Domain.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\bin\Debug\net10.0\AssociationAccounting.Application.pdb
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\bin\Debug\net10.0\AssociationAccounting.Domain.pdb
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\obj\Debug\net10.0\Associat.B327AE3E.Up2Date
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\obj\Debug\net10.0\AssociationAccounting.Infrastructure.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\obj\Debug\net10.0\refint\AssociationAccounting.Infrastructure.dll
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\obj\Debug\net10.0\AssociationAccounting.Infrastructure.pdb
+C:\Users\anok\source\repos\ANOK\HandleMinorBusiess\src\AssociationAccounting.Infrastructure\obj\Debug\net10.0\ref\AssociationAccounting.Infrastructure.dll

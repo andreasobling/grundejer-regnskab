@@ -1,0 +1,49 @@
+@if (Statement is null)
+{
+    <p>Indlæser…</p>
+    return;
+}
+
+<table class="statement">
+    <thead>
+        <tr><th>Konto</th><th>Kategori</th><th class="num">Resultat</th>@if (ShowBudget){<th class="num">Budget</th>}</tr>
+    </thead>
+    <tbody>
+        <tr class="section"><td colspan="4">Indtægter</td></tr>
+        @foreach (var l in Statement.Income) { @Row(l) }
+        <tr class="total"><td></td><td>Indtægter i alt</td><td class="num">@Format.Amount(Statement.TotalIncome)</td>@if (ShowBudget){<td class="num">@Format.Amount(Statement.BudgetIncome)</td>}</tr>
+        <tr class="section"><td colspan="4">Udgifter</td></tr>
+        @foreach (var l in Statement.Expenses) { @Row(l) }
+        <tr class="total"><td></td><td>Udgifter i alt</td><td class="num">@Format.Amount(Statement.TotalExpenses)</td>@if (ShowBudget){<td class="num">@Format.Amount(Statement.BudgetExpenses)</td>}</tr>
+        <tr class="grand"><td></td><td>Årets resultat</td><td class="num @(Statement.Result < 0 ? "neg" : "")">@Format.Amount(Statement.Result)</td>@if (ShowBudget){<td class="num">@Format.Amount(Statement.BudgetResult)</td>}</tr>
+        @if (Statement.Liabilities.Any(l => l.Amount != 0))
+        {
+            <tr class="section"><td colspan="4">Balanceposter (påvirker ikke resultatet)</td></tr>
+            @foreach (var l in Statement.Liabilities.Where(l => l.Amount != 0)) { @Row(l) }
+        }
+    </tbody>
+</table>
+
+@code {
+    private RenderFragment Row(AssociationAccounting.Domain.Reporting.StatementLine l) => __builder =>
+    {
+        <tr class="@(l.Category.Id == SelectedCategoryId ? "selected" : "")">
+            <td>@l.Category.AccountNumber</td>
+            <td>
+                @if (OnCategoryClick.HasDelegate)
+                {
+                    <a href="javascript:void(0)" @onclick="() => OnCategoryClick.InvokeAsync(l.Category.Id)">@l.Category.Name</a>
+                }
+                else
+                {
+                    @l.Category.Name
+                }
+            </td>
+            <td class="num">@Format.Amount(l.Amount)</td>
+            @if (ShowBudget)
+            {
+                <td class="num">@Format.Amount(l.Budget)</td>
+            }
+        </tr>
+    };
+}

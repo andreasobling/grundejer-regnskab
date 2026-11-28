@@ -1,0 +1,92 @@
+@page "/import"
+@inherits YearPageBase
+
+<PageTitle>Import / Eksport</PageTitle>
+<h1>Import / Eksport @YearState.Current?.Year</h1>
+<Alerts Error="@Error" Message="@Message" />
+
+@if (YearState.Current is not null)
+{
+    <section>
+        <h2>Eksport af årsregnskab</h2>
+        <p>Excel-fil med fanerne Resultatopgørelse, Balance og Posteringer.
+            @if (YearState.Current.Status == YearStatus.Open) { <strong>Året er ikke afsluttet – eksporten markeres som foreløbig.</strong> }</p>
+        <a class="btn primary" href="export/@YearState.Current.Id" target="_blank">Hent Excel-regnskab</a>
+    </section>
+
+    <section>
+        <h2>Import af bankposteringer</h2>
+        @if (YearState.Current.Status != YearStatus.Open)
+        {
+            <p>Året er afsluttet. Der kan ikke importeres.</p>
+        }
+        else
+        {
+            <p class="muted">Bankens Excel-eksport (.xlsx) uden overskrift: Dato, Tekst, Beløb, Saldo, Valuta, (Ekstra tekst).</p>
+            <InputFile OnChange="OnFileSelectedAsync" accept=".xlsx" />
+        }
+
+        @if (Preview is not null)
+        {
+            @foreach (var e in Preview.FileErrors) { <div class="alert err">@e</div> }
+            @if (Preview.Rows.Count > 0)
+            {
+                <p>
+                    <strong>@Preview.FileName</strong>: @Preview.Rows.Count rækker læst ·
+                    <span class="badge ok">@Preview.ValidCount gyldige</span>
+                    <span class="badge warn">@Preview.DuplicateCount mulige dubletter</span>
+                    <span class="badge err">@Preview.InvalidCount afvist</span>
+                </p>
+                <table class="grid">
+                    <thead><tr><th>Medtag</th><th>Række</th><th>Dato</th><th>Tekst</th><th class="num">Beløb</th><th class="num">Saldo</th><th>Bemærkning</th></tr></thead>
+                    <tbody>
+                        @foreach (var r in Preview.Rows)
+                        {
+                            <tr class="@RowCss(r)">
+                                <td>
+                                    @if (r.State is AssociationAccounting.Application.Import.PreviewRowState.Valid or AssociationAccounting.Application.Import.PreviewRowState.PossibleDuplicate)
+                                    {
+                                        <input type="checkbox" @bind="r.Include" />
+                                    }
+                                </td>
+                                <td>@r.RowNumber</td>
+                                <td>@(r.Date is null ? "" : Format.Date(r.Date.Value))</td>
+                                <td>@r.Description</td>
+                                <td class="num">@Format.Amount(r.Amount)</td>
+                                <td class="num">@Format.Amount(r.Balance)</td>
+                                <td>@r.Message</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+                <button class="btn primary" disabled="@(!Preview.CanImport)" @onclick="ConfirmAsync">Importér @Preview.Rows.Count(r => r.Include) posteringer</button>
+                <button class="btn" @onclick="() => Preview = null">Annullér</button>
+            }
+        }
+
+        @if (LastBatchImported)
+        {
+            <div class="alert info">Vil du analysere og kategorisere de importerede posteringer nu?
+                <button class="btn" @onclick="CategorizeAsync">Foreslå kategorier</button></div>
+        }
+
+        <h3>Importhistorik</h3>
+        <table class="grid">
+            <thead><tr><th>Tidspunkt</th><th>Fil</th><th class="num">Læst</th><th class="num">Importeret</th><th class="num">Afvist/fravalgt</th><th class="num">Mulige dubletter</th><th>Fejl</th></tr></thead>
+            <tbody>
+                @foreach (var b in History)
+                {
+                    <tr>
+                        <td>@b.ImportedAt.ToLocalTime().ToString("dd-MM-yyyy HH:mm")</td>
+                        <td>@b.FileName</td>
+                        <td class="num">@b.RowsRead</td>
+                        <td class="num">@b.RowsImported</td>
+                        <td class="num">@b.RowsRejected</td>
+                        <td class="num">@b.PossibleDuplicates</td>
+                        <td><small>@b.Errors</small></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </section>
+}
